@@ -17,7 +17,6 @@ h3. Other Resources
 * "Screenshots":http://www.yaaic.org/screenshots/
 * "Videos":http://www.yaaic.org/videos/
 * "Developer":http://www.yaaic.org/developer/
-* "Feedback":http://www.yaaic.org/feedback/
 * "Contact":http://www.yaaic.org/contact/
 
 h3. Chat?
