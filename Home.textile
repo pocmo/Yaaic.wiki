@@ -1,3 +1,6 @@
 Welcome to the Yaaic wiki!
 
 "Yaaic Homepage":http://www.yaaic.org
+
+Chat?
+irc.epd-me.net #yaaic
