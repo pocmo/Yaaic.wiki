@@ -1,6 +1,22 @@
-Welcome to the Yaaic wiki!
+h1. Yaaic - Yet Another Android IRC Client
 
-"Yaaic Homepage":http://www.yaaic.org
+You will find screenshots, videos and more at the official "Yaaic Homepage":http://www.yaaic.org.
 
-Chat?
-irc.epd-me.net #yaaic
+h3. Documentation
+
+* [[Features]]
+* [[Commands]]
+
+h3. External Resources
+
+* "Yaaic on Twitter":http://twitter.com/yaaic
+* "News":http://www.yaaic.org/news/
+* "Screenshots":http://www.yaaic.org/screenshots/
+* "Videos":http://www.yaaic.org/videos/
+* "Developer":http://www.yaaic.org/developer/
+* "Feedback":http://www.yaaic.org/feedback/
+* "Contact":http://www.yaaic.org/contact/
+
+h3. Chat?
+
+The official Yaaic channel: "irc.epd-me.net #yaaic":irc://irc.epd-me.net/#yaaic
