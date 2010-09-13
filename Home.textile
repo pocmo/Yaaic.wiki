@@ -4,10 +4,13 @@ You will find screenshots, videos and more at the official "Yaaic Homepage":http
 
 h3. Documentation
 
-* [[Features]]
-* [[Commands]]
+* "Features":http://www.yaaic.org/documentation/features/
+* "Changelog":http://www.yaaic.org/documentation/changelog/
+* "Commands":http://www.yaaic.org/documentation/commands/
+* "Donate":http://www.yaaic.org/documentation/donate/
+* "Bugs":http://www.yaaic.org/documentation/bugs/
 
-h3. External Resources
+h3. Other Resources
 
 * "Yaaic on Twitter":http://twitter.com/yaaic
 * "News":http://www.yaaic.org/news/
