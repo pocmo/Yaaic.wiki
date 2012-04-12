@@ -2,6 +2,8 @@ h1. Yaaic - Yet Another Android IRC Client
 
 You will find screenshots, videos and more at the official "Yaaic Homepage":http://www.yaaic.org.
 
+Do you want to help translating Yaaic to other languages? We use Crowdin - an online tool - to collaboratively update the different language versions: http://crowdin.net/project/yaaic
+
 h3. Documentation
 
 * "Features":http://www.yaaic.org/documentation/features/
