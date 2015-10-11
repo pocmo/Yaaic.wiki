@@ -23,4 +23,4 @@ h3. Other Resources
 
 h3. Chat?
 
-The official Yaaic channel: "irc.epd-me.net #yaaic":http://tinyurl.com/yaaicirc
+The official Yaaic channel: irc.freenode.net #yaaic
